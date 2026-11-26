@@ -4,26 +4,6 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FFA500&width=435&lines=Software+Engineering+Student;C+Programming+Enthusiast;Robotics+Developer;Always+learning+new+things" alt="Typing SVG" />
 </div>
 
-## 🚀 About Me
-- 🎓 I'm a **Software Engineering Student** passionate about systems programming and robotics
-- 🔭 I'm currently working on **C programming projects** and **robotics applications**
-- 🌱 I'm currently learning **Advanced algorithms**, **Embedded systems**, **Java**, and **Machine learning for robotics**
-- 🤖 I have experience in **robotics programming with C++**
-- 👯 I'm looking to collaborate on **open source projects** and **robotics innovations**
-- 💬 Ask me about **C programming**, **Java**, **robotics**, and **software engineering**
-- 📫 How to reach me: **hamimlohani@gmail.com**
-- ⚡ Fun fact: **I love building things that move and solve real-world problems!**
-
-## 🎓 Education
-- **Bachelor of Science in Software Engineering**
-  - Institute of Information Technology(IIT)
-  - University of Dhaka, Expected Graduation: 2028
-  - **Relevant Coursework:** Data Structures, Algorithms, Operating Systems, Robotics Programming, Software Design Patterns
-  - **Grade:**
-- **HSC**
-  - St. Joseph Higher Secondary School, Mohammadpur Dhaka
-  - **Grade:** A+
-
 ## 🚀 Featured Projects
 
 ### 🤖 Robotics Projects
